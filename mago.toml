@@ -1,5 +1,5 @@
-#:schema https://mago.carthage.software/1.61.0/schema.json
-# php-db/phpdb-qa-tools — shared base configuration.
+#:schema https://mago.carthage.software/1.62.0/schema.json
+# php-db/phpdb-qa-tools: shared base configuration.
 #
 # Consuming repositories extend this file and supply the project-specific
 # facts (php-version, source paths, class-initializers, etc.):
@@ -10,7 +10,7 @@
 #   [source]
 #   paths = ["src", "test"]
 #   includes = ["vendor"]
-version = "1.61.0"
+version = "1.62.0"
 
 [formatter]
 preset = "default"
