@@ -37,6 +37,8 @@ real codebase.
   PHP library practice.
 - **`too-many-methods` excludes `test/`** — test cases legitimately accumulate
   many test methods.
+- **`excessive-method-length` excludes `test/`**: test data providers regularly
+  run past the method-length threshold; their length is data, not logic.
 
 ## Analyzer
 
