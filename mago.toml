@@ -77,6 +77,7 @@ property-name = { enabled = true }
 trait-name = { psr = true }
 variable-name = { enabled = true, camel = true, either = false }
 too-many-methods = { exclude = ["test/"] }
+excessive-method-length = { exclude = ["test/"] }
 no-iterator-to-array-in-foreach = { enabled = true }
 no-duplicate-match-arm = { level = "Help" }
 no-empty-comment = { level = "Help" }
